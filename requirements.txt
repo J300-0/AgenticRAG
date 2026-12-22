@@ -1,0 +1,11 @@
+crewai
+crewai-tools
+ddgs
+faiss-cpu
+langchain-community
+langchain-huggingface
+langchain-ollama
+langchain-text-splitters
+pypdf
+sentence-transformers
+langgraph
