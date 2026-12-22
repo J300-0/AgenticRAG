@@ -34,9 +34,10 @@ You need [Ollama](https://ollama.com), [uv](https://docs.astral.sh/uv/) and Pyth
 ollama pull qwen3.5:9b
 uv venv --python 3.12 .venv
 uv pip install --python .venv -r requirements.txt
+curl.exe -L -o genai-principles.pdf https://www.cmu.edu/intelligentbusiness/expertise/genai-principles.pdf
 ```
 
-If `genai-principles.pdf` is missing, download it from [CMU](https://www.cmu.edu/intelligentbusiness/expertise/genai-principles.pdf) into this folder. The first run also downloads the embedding model.
+The last command downloads the PDF from [CMU](https://www.cmu.edu/intelligentbusiness/expertise/genai-principles.pdf), which is not included in this repository. The first run also downloads the embedding model.
 
 ## Usage
 
@@ -54,7 +55,7 @@ To use a different model or PDF, change `MODEL` or `PDF_PATH` in `agentic_rag.py
 |---|---|
 | `agentic_rag_graph.py` | The LangGraph version, with the `check` step |
 | `agentic_rag.py` | The tutorial version as a plain script, and the functions both versions share |
-| `genai-principles.pdf` | The document it answers from: *Principles of Generative AI* by Karan Singh, CMU |
+| `genai-principles.pdf` | Downloaded during setup. The document it answers from: *Principles of Generative AI* by Karan Singh, CMU |
 
 ## Built with
 

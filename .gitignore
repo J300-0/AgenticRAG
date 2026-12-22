@@ -11,3 +11,6 @@ __pycache__/
 .vscode/
 .idea/
 Thumbs.db
+
+# Third-party document, downloaded during setup (see README)
+genai-principles.pdf
